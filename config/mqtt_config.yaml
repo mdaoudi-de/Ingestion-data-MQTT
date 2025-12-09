@@ -1,0 +1,30 @@
+# Configuration de connexion au broker MQTT
+broker:
+  host: "test.mosquitto.org"   # À adapter si besoin (ex: mqtt.eclipseprojects.io)
+  port: 1883
+  keepalive: 60
+  client_id: "tp_mqtt_mohamed"
+  clean_session: true
+  tls_enabled: false           # Pour ce TP on reste en non sécurisé
+
+# Configuration des logs techniques du script d'ingestion
+logging:
+  technical_log_path: "logs/ingestion.log"
+  level: "INFO"                # DEBUG, INFO, WARNING, ERROR
+
+# Configuration du stockage des données
+storage:
+  raw_log_path: "data/raw/mqtt_raw.log"
+  prepared_csv_path: "data/prepared/sensors_prepared.csv"
+
+# Liste des topics MQTT à écouter
+# ⚠️ Tu devras les adapter après avoir exploré le broker avec mosquitto_sub
+subscriptions:
+  - name: "temperature_airtracker"
+    topic: "airtracker-93411/temperature"
+    qos: 0
+
+  - name: "energy_pleum"
+    topic: "pleum/energy/debug"
+    qos: 0
+

@@ -1,0 +1,86 @@
+2025-12-09 10:46:29,455 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 10:46:29,470 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 10:46:30,596 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 10:46:42,868 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 10:46:42,873 [INFO] Abonnement au topic 'home/+/temperature' (QoS=0)
+2025-12-09 10:46:42,873 [INFO] Abonnement au topic 'home/+/humidity' (QoS=0)
+2025-12-09 10:52:56,320 [INFO] Arrêt demandé par l'utilisateur (Ctrl+C).
+2025-12-09 10:52:56,320 [INFO] Déconnecté du broker (rc=0).
+2025-12-09 10:52:56,320 [INFO] Script d'ingestion terminé.
+2025-12-09 10:53:05,999 [INFO] Démarrage du script d'ingestion MQTT (sans filtre, abonnement à '#').
+2025-12-09 10:53:05,999 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 10:53:06,050 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 10:53:08,209 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 10:53:08,209 [INFO] Abonnement à tous les topics avec le filtre '#' (QoS=0)
+2025-12-09 10:55:58,583 [INFO] Arrêt demandé par l'utilisateur (Ctrl+C).
+2025-12-09 10:55:58,584 [INFO] Déconnecté du broker (rc=0).
+2025-12-09 10:55:58,584 [INFO] Script d'ingestion terminé.
+2025-12-09 11:13:39,929 [INFO] Démarrage du script d'ingestion MQTT (sans filtre, abonnement à '#').
+2025-12-09 11:13:39,930 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 11:13:40,983 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 11:13:43,187 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 11:13:43,189 [INFO] Abonnement à tous les topics avec le filtre '#' (QoS=0)
+2025-12-09 11:15:39,924 [INFO] Déconnecté du broker (rc=16).
+2025-12-09 11:15:39,925 [INFO] Déconnecté du broker (rc=16).
+2025-12-09 11:15:41,864 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 11:15:41,864 [INFO] Abonnement à tous les topics avec le filtre '#' (QoS=0)
+2025-12-09 11:17:14,713 [INFO] Arrêt demandé par l'utilisateur (Ctrl+C).
+2025-12-09 11:17:14,713 [INFO] Déconnecté du broker (rc=0).
+2025-12-09 11:17:14,713 [INFO] Script d'ingestion terminé.
+2025-12-09 11:40:27,226 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 11:40:27,227 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 11:40:28,344 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 11:40:28,523 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 11:40:28,523 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 11:40:28,523 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
+2025-12-09 11:42:08,776 [INFO] Arrêt demandé par l'utilisateur (Ctrl+C).
+2025-12-09 11:42:08,777 [INFO] Déconnecté du broker (rc=0).
+2025-12-09 11:42:08,777 [INFO] Script d'ingestion terminé.
+2025-12-09 11:42:26,474 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 11:42:26,478 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 11:42:26,512 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 11:42:26,989 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 11:42:26,989 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 11:42:26,989 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
+2025-12-09 11:43:29,110 [INFO] Arrêt demandé par l'utilisateur (Ctrl+C).
+2025-12-09 11:43:29,110 [INFO] Déconnecté du broker (rc=0).
+2025-12-09 11:43:29,110 [INFO] Script d'ingestion terminé.
+2025-12-09 11:43:45,161 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 11:43:45,162 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 11:43:45,181 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 11:43:46,156 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 11:43:46,158 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 11:43:46,158 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
+2025-12-09 11:56:11,929 [INFO] Arrêt demandé par l'utilisateur (Ctrl+C).
+2025-12-09 11:56:11,929 [INFO] Déconnecté du broker (rc=0).
+2025-12-09 11:56:11,931 [INFO] Script d'ingestion terminé.
+2025-12-09 12:13:18,409 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 12:13:18,409 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 12:13:18,481 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 12:13:19,001 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 12:13:19,001 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 12:13:19,001 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
+2025-12-09 12:14:28,182 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 12:14:28,184 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 12:14:28,272 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 12:14:28,736 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 12:14:28,736 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 12:14:28,736 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
+2025-12-09 12:19:09,626 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 12:19:09,626 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 12:19:09,688 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 12:19:09,997 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 12:19:09,998 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 12:19:09,999 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
+2025-12-09 12:20:45,358 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 12:20:45,360 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 12:20:45,386 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 12:20:45,509 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 12:20:45,509 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 12:20:45,509 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
+2025-12-09 12:22:31,672 [INFO] Démarrage du script d'ingestion MQTT.
+2025-12-09 12:22:31,673 [INFO] Connexion au broker MQTT test.mosquitto.org:1883 ...
+2025-12-09 12:22:31,699 [INFO] Entrée dans la boucle MQTT (Ctrl+C pour arrêter).
+2025-12-09 12:22:31,718 [INFO] Connecté au broker MQTT avec succès.
+2025-12-09 12:22:31,718 [INFO] Abonnement au topic 'airtracker-93411/temperature' (QoS=0)
+2025-12-09 12:22:31,718 [INFO] Abonnement au topic 'pleum/energy/debug' (QoS=0)
